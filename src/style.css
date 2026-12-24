@@ -1,0 +1,46 @@
+html, body  {
+    margin: 0px;
+    background-color: #0F5132;
+    color: white;
+}
+
+
+.titulo {
+    text-align: center;
+    background-color: rgba(255, 25, 0, 0.741);
+    padding: 25px;
+    font-size: 70px;
+    font-family: "Monoton", sans-serif;
+    color: #F5D061;
+    letter-spacing: 5px;
+    text-shadow:
+        0px 2px 0px #8C6214,
+        0px 4px 0px #4A3106,
+        0px 6px 10px rgba(0, 0, 0, 0.75);
+}
+
+.carta {
+    position: relative;
+    width: 150px;
+    left: 100px;
+    margin-left:  -75px;
+    margin-top: 15px;
+}
+
+#computadora-cartas, #jugador-cartas {
+    height: 250px;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+.btn {
+
+    border-radius: 15px;
+    margin: 5px;
+}
+
+.botones{
+    margin-top: 50px;
+}
